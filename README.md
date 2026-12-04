@@ -33,8 +33,15 @@ Referências associadas aos conceitos: NIST CSF 2.0 e materiais do CERT.br. A at
 
 Os referenciais são complementares: o NIST orienta a gestão, o MITRE apoia a análise de comportamento adversário e o OWASP orienta a segurança de aplicações. O OWASP Top 10 é um recurso de conscientização, não uma garantia de ausência de vulnerabilidades.
 
-## Materiais e evidências
-Foram gerados um mapa mental, uma apresentação de 12 slides, três capturas de tela com citações e um relatório interativo. Os arquivos de imagem e PDF estão preparados para upload nas pastas materiais/ e evidencias/. O relatório interativo não foi exportado.
+Evidências reais do chat: [comparação e citações](evidencias/chat-01.png), [quadro comparativo](evidencias/chat-02.png) e [referências do NIST](evidencias/chat-03.png).
+
+## Materiais gerados
+- [Mapa mental (PNG)](materiais/mapa-mental.png)
+- [Apresentação de 12 slides (PDF)](materiais/apresentacao.pdf)
+
+![Mapa mental do projeto](materiais/mapa-mental.png)
+
+O relatório interativo também foi gerado no notebook, mas não foi exportado.
 
 ## Limitações e revisão
 O notebook pode cometer erros. A fonte NIST SP 800-12 Rev. 1 apareceu com erro de importação; não foi contabilizada como fonte ativa validada. A importação da videoaula foi relatada pelo estudante, sem captura de confirmação. Os materiais foram gerados antes da inclusão do vídeo. O acesso público do notebook deve ser testado em janela anônima antes da submissão.
